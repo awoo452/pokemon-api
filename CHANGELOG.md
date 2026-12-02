@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/
 spec/v2.0.0.html).
 
+## [1.3.33] - 2026-12-02
+WEED-42069 — Point Rails project CLAUDE.md files at the shared agent rules
+### Changed
+- `CLAUDE.md`: fetch the owner's shared rules from `awoo452/rails-agent` on GitHub.
+
 ## [1.3.32] - 2026-11-20
 PM-193 — One version-bump pull request per repo from its Dependabot branches
 ### Changed
